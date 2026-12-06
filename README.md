@@ -1,5 +1,9 @@
 # Tracking Code for Google Analytics
 
+> [!WARNING]
+> **This plugin is discontinued and no longer maintained.** It gets no updates, security fixes, or support, and it is closed on WordPress.org. This repository is archived and read-only. Please remove the plugin and add your tracking code through a maintained plugin or your theme.
+
+
 **Contributors:** claytoncollie \
 **Donate link:** https://commerce.coinbase.com/checkout/2aa628a4-f12e-4231-a6eb-9887ddc6e9aa \
 **Tags:** google, analytics, tracking code, tracking, universal analytics, tracking snippet \
